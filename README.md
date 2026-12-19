@@ -1,10 +1,10 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00A693&center=true&vCenter=true&width=700&lines=Hi+there+%F0%9F%91%8B+Welcome+to+my+GitHub!;I'm+Arash+Shokri;VoIP+%7C+Linux+%7C+DevOps+%7C+Backend;Building+reliable+communication+systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00A693&center=true&vCenter=true&width=700&lines=Hi+there+%F0%9F%91%8B+Welcome+to+my+GitHub!;I'm+Arash+Shokri;VoIP+%7C+Linux+%7C+DevOps+%7C+reliable+communication+systems)](https://git.io/typing-svg)
 
 # Hi, I'm Arash Shokri 👋
 
-**VoIP & Telephony • Linux • DevOps • Backend Development**
+**VoIP & Telephony • DevOps • Linux **
 
 I enjoy building reliable communication platforms, automation tools, backend services, and infrastructure around **Docker**, **Python**, **Microservices**, **Linux**, and **Asterisk / SIP**.
 
